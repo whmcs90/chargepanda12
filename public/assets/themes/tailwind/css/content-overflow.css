@@ -1,0 +1,30 @@
+.prose {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.prose pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.prose table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.prose iframe,
+.prose video,
+.prose embed,
+.prose object {
+    display: block;
+    max-width: 100%;
+}
+
+.prose iframe {
+    width: 100%;
+}

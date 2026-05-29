@@ -1,0 +1,866 @@
+/* 
+   Merged Styles from simple-bs.html and advance-bs.html 
+   to ensure exact design replication in Vue App.
+   SCOPED TO #product-manager-app
+*/
+
+#product-manager-app {
+    --bs-font-sans-serif: 'Inter', sans-serif;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-primary: #135bec;
+    --bs-primary-rgb: 19, 91, 236;
+    --bs-body-bg: #f6f6f8;
+    /* background-light */
+    --bs-body-color: #1e293b;
+    /* slate-800 equivalent */
+    --bs-border-color: #e2e8f0;
+    /* slate-200 */
+
+    /* Reset base font size to ensuring consistent sizing */
+    font-size: 1rem;
+    color: var(--bs-body-color);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* =========================================
+   BS5 COMPATIBILITY LAYER (Complete Polyfills)
+   Scoped to #product-manager-app with !important
+   to override host BS4 styles and enforce BS5 scale.
+   ========================================= */
+
+/* 1. Gap Utilities (Flexbox) */
+#product-manager-app .gap-0 {
+    gap: 0 !important;
+}
+
+#product-manager-app .gap-1 {
+    gap: 0.25rem !important;
+}
+
+#product-manager-app .gap-2 {
+    gap: 0.5rem !important;
+}
+
+#product-manager-app .gap-3 {
+    gap: 1rem !important;
+}
+
+#product-manager-app .gap-4 {
+    gap: 1.5rem !important;
+}
+
+#product-manager-app .gap-5 {
+    gap: 3rem !important;
+}
+
+/* 2. Margin & Padding (Standard BS5 Scale) */
+/* m-* */
+#product-manager-app .m-0 {
+    margin: 0 !important;
+}
+
+#product-manager-app .m-1 {
+    margin: 0.25rem !important;
+}
+
+#product-manager-app .m-2 {
+    margin: 0.5rem !important;
+}
+
+#product-manager-app .m-3 {
+    margin: 1rem !important;
+}
+
+#product-manager-app .m-4 {
+    margin: 1.5rem !important;
+}
+
+#product-manager-app .m-5 {
+    margin: 3rem !important;
+}
+
+#product-manager-app .m-auto {
+    margin: auto !important;
+}
+
+/* p-* */
+#product-manager-app .p-0 {
+    padding: 0 !important;
+}
+
+#product-manager-app .p-1 {
+    padding: 0.25rem !important;
+}
+
+#product-manager-app .p-2 {
+    padding: 0.5rem !important;
+}
+
+#product-manager-app .p-3 {
+    padding: 1rem !important;
+}
+
+#product-manager-app .p-4 {
+    padding: 1.5rem !important;
+}
+
+#product-manager-app .p-5 {
+    padding: 3rem !important;
+}
+
+/* px-* */
+#product-manager-app .px-0 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+#product-manager-app .px-1 {
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+}
+
+#product-manager-app .px-2 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+}
+
+#product-manager-app .px-3 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+}
+
+#product-manager-app .px-4 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+}
+
+#product-manager-app .px-5 {
+    padding-left: 3rem !important;
+    padding-right: 3rem !important;
+}
+
+/* py-* */
+#product-manager-app .py-0 {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+#product-manager-app .py-1 {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+}
+
+#product-manager-app .py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+#product-manager-app .py-3 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+
+#product-manager-app .py-4 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+}
+
+#product-manager-app .py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+
+/* pt/pb/ps/pe/mt/mb/ms/me overrides for specificity */
+#product-manager-app .mb-0 {
+    margin-bottom: 0 !important;
+}
+
+#product-manager-app .mb-1 {
+    margin-bottom: 0.25rem !important;
+}
+
+#product-manager-app .mb-2 {
+    margin-bottom: 0.5rem !important;
+}
+
+#product-manager-app .mb-3 {
+    margin-bottom: 1rem !important;
+}
+
+#product-manager-app .mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+#product-manager-app .mb-5 {
+    margin-bottom: 3rem !important;
+}
+
+#product-manager-app .mt-0 {
+    margin-top: 0 !important;
+}
+
+#product-manager-app .mt-1 {
+    margin-top: 0.25rem !important;
+}
+
+#product-manager-app .mt-2 {
+    margin-top: 0.5rem !important;
+}
+
+#product-manager-app .mt-3 {
+    margin-top: 1rem !important;
+}
+
+#product-manager-app .mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+#product-manager-app .mt-5 {
+    margin-top: 3rem !important;
+}
+
+/* 3. Logical Properties (Start/End vs Left/Right) */
+#product-manager-app .ms-0 {
+    margin-left: 0 !important;
+}
+
+#product-manager-app .ms-1 {
+    margin-left: 0.25rem !important;
+}
+
+#product-manager-app .ms-2 {
+    margin-left: 0.5rem !important;
+}
+
+#product-manager-app .ms-3 {
+    margin-left: 1rem !important;
+}
+
+#product-manager-app .ms-auto {
+    margin-left: auto !important;
+}
+
+#product-manager-app .me-0 {
+    margin-right: 0 !important;
+}
+
+#product-manager-app .me-1 {
+    margin-right: 0.25rem !important;
+}
+
+#product-manager-app .me-2 {
+    margin-right: 0.5rem !important;
+}
+
+#product-manager-app .me-3 {
+    margin-right: 1rem !important;
+}
+
+#product-manager-app .me-auto {
+    margin-right: auto !important;
+}
+
+#product-manager-app .ps-0 {
+    padding-left: 0 !important;
+}
+
+#product-manager-app .ps-3 {
+    padding-left: 1rem !important;
+}
+
+#product-manager-app .pe-3 {
+    padding-right: 1rem !important;
+}
+
+/* 3. Font Sizes (fs-*) */
+#product-manager-app .fs-1 {
+    font-size: 2.5rem !important;
+}
+
+#product-manager-app .fs-2 {
+    font-size: 2rem !important;
+}
+
+#product-manager-app .fs-3 {
+    font-size: 1.75rem !important;
+}
+
+#product-manager-app .fs-4 {
+    font-size: 1.5rem !important;
+}
+
+#product-manager-app .fs-5 {
+    font-size: 1.25rem !important;
+}
+
+#product-manager-app .fs-6 {
+    font-size: 1rem !important;
+}
+
+/* 4. Grid Gutters (g-*) */
+/* BS4 uses strict margins for rows. We need to emulate BS5 gutters variables if possible, 
+   but for simplicity, we'll use margin utilities on columns if rows have g-* classes */
+#product-manager-app .g-4 {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 1.5rem;
+    margin-top: calc(var(--bs-gutter-y) * -1);
+    margin-right: calc(var(--bs-gutter-x) * -.5);
+    margin-left: calc(var(--bs-gutter-x) * -.5);
+}
+
+#product-manager-app .g-4>* {
+    padding-right: calc(var(--bs-gutter-x) * .5);
+    padding-left: calc(var(--bs-gutter-x) * .5);
+    margin-top: var(--bs-gutter-y);
+}
+
+/* 5. Borders */
+#product-manager-app .border-opacity-10 {
+    --bs-border-opacity: 0.1;
+    border-color: rgba(var(--bs-body-color-rgb), var(--bs-border-opacity)) !important;
+}
+
+#product-manager-app .border-opacity-50 {
+    --bs-border-opacity: 0.5;
+    border-color: rgba(var(--bs-body-color-rgb), var(--bs-border-opacity)) !important;
+}
+
+/* =========================================
+   END POLYFILLS
+   ========================================= */
+
+[data-bs-theme="dark"] #product-manager-app {
+    --bs-body-bg: #101622;
+    /* background-dark */
+    --bs-body-color: #f1f5f9;
+    /* slate-100 */
+    --bs-border-color: #1e293b;
+    /* slate-800 */
+    --bs-card-bg: #151b2b;
+}
+
+/* Utility Overrides */
+#product-manager-app .rounded-xl {
+    border-radius: 0.75rem !important;
+}
+
+#product-manager-app .rounded-lg {
+    border-radius: 0.5rem !important;
+}
+
+/* Helpers */
+#product-manager-app .text-primary-hover:hover {
+    color: #0e4bce !important;
+}
+
+#product-manager-app .bg-surface {
+    background-color: #fff;
+}
+
+#product-manager-app .cursor-grab {
+    cursor: grab;
+}
+
+#product-manager-app .fw-semibold {
+    font-weight: 600 !important;
+}
+
+#product-manager-app .fw-medium {
+    font-weight: 500 !important;
+}
+
+/* 3. Text Alignment (BS5) */
+#product-manager-app .text-start {
+    text-align: left !important;
+}
+
+#product-manager-app .text-end {
+    text-align: right !important;
+}
+
+#product-manager-app .text-center {
+    text-align: center !important;
+}
+
+#product-manager-app .text-secondary {
+    color: #64748b !important;
+}
+
+/* slate-500 */
+#product-manager-app .small {
+    font-size: 0.875rem;
+}
+
+#product-manager-app .x-small {
+    font-size: 0.75rem;
+}
+
+/* 6. Layout & Containers */
+#product-manager-app .container-xxl {
+    width: 100%;
+    padding-right: var(--bs-gutter-x, 0.75rem);
+    padding-left: var(--bs-gutter-x, 0.75rem);
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 1320px;
+}
+
+/* 7. Forms & Backgrounds */
+#product-manager-app .form-label {
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+#product-manager-app .bg-body {
+    background-color: var(--bs-body-bg) !important;
+}
+
+#product-manager-app .bg-opacity-50 {
+    opacity: 0.5 !important;
+}
+
+/* Extended Spacing Utilities (not in BS5 default) */
+#product-manager-app .px-6 {
+    padding-left: 4rem !important;
+    padding-right: 4rem !important;
+}
+
+#product-manager-app .px-8 {
+    padding-left: 6rem !important;
+    padding-right: 6rem !important;
+}
+
+#product-manager-app .py-6 {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+}
+
+#product-manager-app .py-8 {
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+}
+
+/* Responsive variants used in template */
+@media (min-width: 576px) {
+    #product-manager-app .px-sm-6 {
+        padding-left: 4rem !important;
+        padding-right: 4rem !important;
+    }
+
+    #product-manager-app .px-sm-8 {
+        padding-left: 6rem !important;
+        padding-right: 6rem !important;
+    }
+}
+
+@media (min-width: 992px) {
+    #product-manager-app .px-lg-6 {
+        padding-left: 4rem !important;
+        padding-right: 4rem !important;
+    }
+
+    #product-manager-app .px-lg-8 {
+        padding-left: 6rem !important;
+        padding-right: 6rem !important;
+    }
+}
+
+/* Navbar (using Simple's blurred style as default) */
+#product-manager-app .navbar {
+    backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] #product-manager-app .navbar {
+    background-color: rgba(21, 27, 43, 0.8);
+}
+
+/* Sidebar Sticky */
+#product-manager-app .sticky-top-24 {
+    position: sticky;
+    top: 6rem;
+    z-index: 1020;
+}
+
+/* Cards */
+#product-manager-app .card {
+    border: 1px solid var(--bs-border-color);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+}
+
+[data-bs-theme="dark"] #product-manager-app .card {
+    background-color: #151b2b;
+}
+
+/* Inputs & Forms */
+#product-manager-app .form-control,
+#product-manager-app .form-select {
+    padding: 0.75rem 1rem;
+    border-color: var(--bs-border-color);
+    background-color: #fff;
+    color: var(--bs-body-color);
+    border-radius: 0.5rem;
+}
+
+/* =========================================
+   FORM SWITCH (Toggle)
+   The admin CSS positions the toggle via float: left, which is
+   ignored inside flex containers. We re-implement the full
+   form-switch appearance here so it always renders correctly.
+   ========================================= */
+
+#product-manager-app .form-switch {
+    padding-left: 2.5em !important;
+}
+
+#product-manager-app .form-switch .form-check-input {
+    display: block !important;
+    width: 2em !important;
+    height: 1em !important;
+    float: left !important;
+    margin-top: 0.25em !important;
+    margin-left: -2.5em !important;
+    background-color: #e2e8f0;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%280%2c0%2c0%2c0.25%29'/%3e%3c/svg%3e") !important;
+    background-position: left center !important;
+    background-repeat: no-repeat !important;
+    background-size: 1em auto !important;
+    border: 1px solid rgba(0, 0, 0, 0.15) !important;
+    border-radius: 2em !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    cursor: pointer;
+    transition: background-position 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out !important;
+}
+
+#product-manager-app .form-switch .form-check-input:checked {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    background-position: right center !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e") !important;
+}
+
+#product-manager-app .form-switch .form-check-input:disabled {
+    opacity: 0.4 !important;
+    cursor: not-allowed !important;
+    pointer-events: none;
+}
+
+/* Restore small-variant sizing overridden by the generic rule above */
+#product-manager-app .form-control-sm {
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.875rem !important;
+    border-radius: 0.25rem !important;
+    min-height: unset !important;
+}
+
+#product-manager-app .form-select-sm {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+    padding-left: 0.5rem !important;
+    font-size: 0.875rem !important;
+    border-radius: 0.25rem !important;
+}
+
+[data-bs-theme="dark"] #product-manager-app .form-control,
+[data-bs-theme="dark"] #product-manager-app .form-select {
+    background-color: #0b1019;
+    border-color: #334155;
+    color: #fff;
+}
+
+#product-manager-app .form-control:focus,
+#product-manager-app .form-select:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 1px var(--bs-primary);
+    /* ring-1 style */
+    background-color: #fff;
+}
+
+[data-bs-theme="dark"] #product-manager-app .form-control:focus,
+[data-bs-theme="dark"] #product-manager-app .form-select:focus {
+    background-color: #0f172a;
+}
+
+/* Rich Text Toolbar Buttons */
+#product-manager-app .btn-toolbar-icon {
+    padding: 0.375rem;
+    border-radius: 0.25rem;
+    color: #64748b;
+    border: none;
+    background: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#product-manager-app .btn-toolbar-icon:hover {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+/* Product Type Toggle (Simple Style) */
+#product-manager-app .btn-group-toggle-custom {
+    background-color: #f1f5f9;
+    border-radius: 0.5rem;
+    padding: 0.25rem;
+}
+
+#product-manager-app .btn-toggle-custom {
+    border: 1px solid transparent;
+    border-radius: 0.375rem;
+    color: #64748b;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    background: transparent;
+    transition: all 0.2s;
+}
+
+#product-manager-app .btn-toggle-custom.active,
+#product-manager-app .btn-toggle-custom:hover {
+    background-color: #fff;
+    color: var(--bs-primary);
+    border-color: #e2e8f0;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Toggle Segment (Advanced Style) */
+#product-manager-app .toggle-segment {
+    background-color: #f1f5f9;
+    padding: 0.375rem;
+    border-radius: 0.5rem;
+    position: relative;
+    display: flex;
+}
+
+#product-manager-app .toggle-segment .btn {
+    border: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #64748b;
+    width: 50%;
+    border-radius: 0.375rem;
+    z-index: 1;
+    transition: all 0.2s;
+}
+
+#product-manager-app .toggle-segment .btn.active {
+    background-color: #fff;
+    color: #135bec;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Custom Badges */
+#product-manager-app .bg-primary-subtle {
+    background-color: rgba(19, 91, 236, 0.1) !important;
+    color: #135bec !important;
+}
+
+#product-manager-app .bg-secondary-subtle {
+    background-color: #f1f5f9 !important;
+    color: #64748b !important;
+}
+
+#product-manager-app .bg-success-subtle {
+    background-color: #dcfce7 !important;
+    color: #166534 !important;
+}
+
+#product-manager-app .bg-warning-subtle {
+    background-color: #fef9c3 !important;
+    color: #854d0e !important;
+}
+
+/* Table Styles - Scoped */
+#product-manager-app .table {
+    --bs-table-bg: transparent;
+    --bs-table-color: inherit;
+    --bs-table-border-color: var(--bs-border-color);
+}
+
+#product-manager-app .table th {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+#product-manager-app .table-hover tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+#product-manager-app .bg-highlight {
+    background-color: rgba(19, 91, 236, 0.05) !important;
+}
+
+/* Icon Square */
+#product-manager-app .icon-square {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+}
+
+/* Upload Areas */
+#product-manager-app .hover-border-primary:hover {
+    border-color: #135bec !important;
+}
+
+#product-manager-app .transition {
+    transition: all 0.2s ease;
+}
+
+/* Custom Toggle Switch (from simple-bs.html) */
+#product-manager-app .toggle-checkbox {
+    display: none;
+}
+
+#product-manager-app .toggle-label {
+    width: 3rem;
+    height: 1.5rem;
+    background-color: #e2e8f0;
+    border-radius: 9999px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    display: inline-block;
+}
+
+[data-bs-theme="dark"] #product-manager-app .toggle-label {
+    background-color: #334155;
+}
+
+#product-manager-app .toggle-label:after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-color: white;
+    border-radius: 50%;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+#product-manager-app .toggle-checkbox:checked+.toggle-label {
+    background-color: var(--bs-primary);
+}
+
+#product-manager-app .toggle-checkbox:checked+.toggle-label:after {
+    transform: translateX(100%);
+}
+
+/* Custom Scrollbar */
+#product-manager-app ::-webkit-scrollbar {
+    width: 8px;
+}
+
+#product-manager-app ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#product-manager-app ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+#product-manager-app ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* 
+    Custom Button (Operations Style) 
+    Why: Global .btn-light is too faint (#f8f9fa) and lacks contrast against white cards.
+    We need a pure white button with our scoped border color (#e2e8f0).
+*/
+#product-manager-app .btn-white {
+    --bs-btn-color: var(--bs-body-color);
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: var(--bs-border-color);
+    --bs-btn-hover-color: var(--bs-body-color);
+    --bs-btn-hover-bg: #f8fafc;
+    --bs-btn-hover-border-color: #cbd5e1;
+    --bs-btn-focus-shadow-rgb: 226, 232, 240;
+
+    background-color: var(--bs-btn-bg);
+    border: 1px solid var(--bs-btn-border-color);
+    color: var(--bs-btn-color);
+}
+
+/* 
+    Utility Classes for Product Media Uploader 
+*/
+#product-manager-app .border-dashed {
+    border-style: dashed !important;
+}
+
+#product-manager-app .border-2 {
+    border-width: 2px !important;
+}
+
+#product-manager-app .cursor-pointer {
+    cursor: pointer;
+}
+
+#product-manager-app .object-fit-cover {
+    object-fit: cover;
+}
+
+#product-manager-app .border-secondary-subtle {
+    border-color: #dee2e6 !important;
+}
+
+/* 
+    CKEditor: Default height for the editing area 
+*/
+#product-manager-app .ck-editor__editable {
+    min-height: 150px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* 
+    Expanded Editor: Full-screen overlay when writing 
+*/
+#product-manager-app .editor-expanded {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1050;
+    background: #fff;
+    border-radius: 0 !important;
+    overflow: hidden;
+    padding: 2rem 3rem !important;
+    animation: editorFadeIn .2s ease;
+}
+
+#product-manager-app .editor-expanded .ck-editor__editable {
+    height: calc(100vh - 380px) !important;
+    min-height: 200px !important;
+    overflow-y: auto !important;
+}
+
+@keyframes editorFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#product-manager-app .input-group-text {
+    border-color: var(--bs-border-color) !important;
+}

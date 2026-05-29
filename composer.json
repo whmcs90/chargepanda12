@@ -1,0 +1,104 @@
+{
+  "name": "laravel/laravel",
+  "type": "project",
+  "description": "The Laravel Framework.",
+  "keywords": [
+    "framework",
+    "laravel"
+  ],
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "aws/aws-sdk-php": "^3.279",
+    "braintree/braintree_php": "^6.20",
+    "cviebrock/eloquent-sluggable": "*",
+    "doctrine/dbal": "^3.0",
+    "gloudemans/shoppingcart": "dev-master",
+    "guzzlehttp/guzzle": "^7.7",
+    "instamojo/instamojo-php": "^0.4.0",
+    "intervention/image": "^2.5",
+    "laracasts/flash": "^3.0",
+    "laravel/ai": "^0.5.1",
+    "laravel/framework": "^13.0",
+    "laravel/sanctum": "*",
+    "laravel/socialite": "*",
+    "laravel/tinker": "*",
+    "laravel/ui": "*",
+    "omnipay/paypal": "^3.0",
+    "omnipay/stripe": "^3.1",
+    "php-http/guzzle7-adapter": "^1.0",
+    "plank/laravel-mediable": "*",
+    "razorpay/razorpay": "2.*",
+    "socialiteproviders/envato": "^4.1",
+    "spatie/laravel-permission": "*",
+    "spatie/laravel-webhook-server": "*"
+  },
+  "require-dev": {
+    "fakerphp/faker": "^1.23",
+    "laravel/sail": "^1.0.1",
+    "mockery/mockery": "^1.6",
+    "nunomaduro/collision": "*",
+    "phpunit/phpunit": "*",
+    "spatie/laravel-ignition": "*"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  },
+  "extra": {
+    "laravel": {
+      "dont-discover": [
+        "laravel/telescope"
+      ]
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Modules\\": "modules/",
+      "Database\\Factories\\": "database/factories/",
+      "Database\\Seeders\\": "database/seeders/"
+    },
+    "files": [
+      "app/Http/helpers.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/",
+      "Modules\\AiAgentsCore\\Tests\\": "modules/AiAgentsCore/tests/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "scripts": {
+    "post-autoload-dump": [
+      "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+      "@php artisan optimize:clear",
+      "@php artisan package:discover --ansi"
+    ],
+    "post-root-package-install": [
+      "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ],
+    "post-install-cmd": [
+      "@php artisan vendor:publish --tag=installer-assets --ansi --force"
+    ],
+    "post-create-project-cmd": [
+      "@php artisan key:generate --ansi"
+    ]
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/rkbwp/laravelshoppingcart"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/rkbwp/entrust"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Modern Tailwind",
+    "version": "1.0.0",
+    "author": "ChargePanda",
+    "features": {
+        "blog": true,
+        "ecommerce": true,
+        "dark_mode": false
+    },
+    "menu_locations": {
+        "header": "Header Menu",
+        "footer_1": "Footer Column 1",
+        "footer_2": "Footer Column 2"
+    },
+    "settings": {
+        "colors": {
+            "primary": "#3b82f6",
+            "secondary": "#64748b"
+        },
+        "font_family": "Inter, sans-serif"
+    }
+}
